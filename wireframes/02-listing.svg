@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="16" width="760" height="44" rx="8" fill="#FFFFFF" stroke="#94A3B8"/>
+  <!-- Search & Filters -->
+  <rect x="20" y="76" width="760" height="72" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="36" y="94" width="250" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="300" y="94" width="130" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="444" y="94" width="130" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="588" y="94" width="176" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <!-- Service Cards Grid -->
+  <rect x="20" y="166" width="242" height="135" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="279" y="166" width="242" height="135" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="538" y="166" width="242" height="135" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="20" y="316" width="242" height="135" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="279" y="316" width="242" height="135" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="538" y="316" width="242" height="135" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <!-- Pagination -->
+  <rect x="260" y="468" width="280" height="34" rx="8" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="24" y="512" font-family="sans-serif" font-size="12" fill="#64748B">Wireframe 02 — Service History &amp; Vehicle Listing (Search, Filter, Sort, Pagination)</text>
+</svg>

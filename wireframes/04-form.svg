@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="16" width="760" height="44" rx="8" fill="#FFFFFF" stroke="#94A3B8"/>
+  <!-- Stepper -->
+  <rect x="100" y="80" width="600" height="56" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <circle cx="170" cy="108" r="14" fill="#0284C7"/>
+  <line x1="188" y1="108" x2="382" y2="108" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="400" cy="108" r="14" fill="#E2E8F0" stroke="#94A3B8"/>
+  <line x1="418" y1="108" x2="612" y2="108" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="630" cy="108" r="14" fill="#E2E8F0" stroke="#94A3B8"/>
+  <!-- Multi-step Form Card -->
+  <rect x="100" y="152" width="600" height="330" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="128" y="176" width="260" height="22" rx="4" fill="#0F172A"/>
+  <rect x="128" y="214" width="544" height="42" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="128" y="274" width="544" height="42" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="128" y="334" width="260" height="42" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="412" y="334" width="260" height="42" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="542" y="422" width="130" height="40" rx="6" fill="#0284C7"/>
+  <text x="24" y="510" font-family="sans-serif" font-size="12" fill="#64748B">Wireframe 04 — Multi-Step Service Booking Form</text>
+</svg>

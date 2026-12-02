@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="20" y="16" width="760" height="44" rx="8" fill="#FFFFFF" stroke="#94A3B8"/>
+  <!-- KPI Row -->
+  <rect x="20" y="80" width="178" height="84" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="214" y="80" width="178" height="84" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="408" y="80" width="178" height="84" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="602" y="80" width="178" height="84" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <!-- Advisor Queue Table -->
+  <rect x="20" y="182" width="760" height="304" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+  <rect x="40" y="202" width="220" height="22" rx="4" fill="#0F172A"/>
+  <rect x="40" y="242" width="720" height="42" rx="6" fill="#F1F5F9"/>
+  <rect x="40" y="294" width="720" height="42" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="40" y="346" width="720" height="42" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="40" y="398" width="720" height="42" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="24" y="510" font-family="sans-serif" font-size="12" fill="#64748B">Wireframe 06 — Service Advisor Admin Console</text>
+</svg>
